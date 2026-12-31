@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "arabic-rag-bench"
+version = "0.1.0"
+description = "Reproducible Arabic + English RAG retrieval and groundedness benchmark"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Ibrahim Ali Murad Al Bulshi"}]
+keywords = ["arabic", "nlp", "rag", "benchmark", "information-retrieval", "llm"]
+
+[project.optional-dependencies]
+dev = ["pytest>=8.0"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["src"]
